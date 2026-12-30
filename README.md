@@ -1,6 +1,15 @@
 # Open TANUKI Circuit Graphs
 
-This repository stores the circuit graphs for [Open TANUKI](https://opentanuki.com).
+This repository is reserved for the published circuit graphs of Open TANUKI, an
+open database for algebraic complexity theory and arithmetic algorithms. It
+holds no graphs yet, since the website builds the graph of each circuit directly
+from the [Open TANUKI database](https://github.com/opentanuki/database) with the
+[circuit graph tool](https://github.com/opentanuki/circuit-graph).
+
+For the full picture of Open TANUKI, see the [main
+repository](https://github.com/opentanuki/opentanuki), the
+[database](https://github.com/opentanuki/database), and the
+[API](https://github.com/opentanuki/api).
 
 ## Licensing
 
